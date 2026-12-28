@@ -14,10 +14,12 @@
 <body>
 
     <header class="header">
-      <nav class="header-nav">
+      <nav class="header-nav" aria-label="Navegação principal">
         <a href="../index.html">home</a>
         <span>|</span>
         <a href="about.html">about</a>
+        <span>|</span>
+        <a href="journal.html">journal</a>
         <span>|</span>
         <a href="contact.html">contact</a>
         <span>|</span>
@@ -25,43 +27,70 @@
       </nav>
     </header>
 
-    <main>
-        <div class="page contact-page">
-            <section class="about-intro">
+  <main>
+    <div class="page about-page">
 
-                <h2>Sophia Guimarães.</h2>
+      <section class="about-intro">
+        <span class="about-label">um pouco sobre mim</span>
 
-                <p>Tenho 19 anos e trabalho com produção musical desde 2021. desenho desde que me entendo por gente, 
-                    faço alguns vídeos (ruins) pro youtube e amo muito minecraft. escuto música por boa parte do dia, 
-                    sou só alguém tentando transformar um monte de interesses diferentes em coisas que valham a pena 
-                    compartilhar.
-                </p>
+        <h2>Sophia Guimarães.</h2>
 
-            </section>
+        <p>
+          Tenho 19 anos e trabalho com produção musical desde 2021.
+          Desenho desde que me entendo por gente, faço alguns vídeos
+          (ruins) para o YouTube e amo muito Minecraft.
+        </p>
 
-            <section class="about-interests">
-                <h4>Interesses.</h4>
+        <p>
+          Escuto música durante boa parte do dia e gosto de experimentar
+          diferentes formas de criação. Sou só alguém tentando transformar
+          um monte de interesses diferentes em coisas que valham a pena
+          compartilhar.
+        </p>
+      </section>
 
-                <p>programação · musica · design · cinema.</p>
+      <section class="about-projects">
+        <h4>My artwork.</h4>
 
-                <h4>musicas que eu gosto de ouvir.</h4>
+        <p>
+          Também gosto de desenhar e compartilhar algumas das coisas que faço.
+          Você pode encontrar meus desenhos nos perfis abaixo.
+        </p>
 
-                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/06gNl6l6VzmvHLPaaxIS4a?utm_source=generator&si=6221387a334940e3" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            </section>
+        <div class="social about-social">
+          <a href="https://www.instagram.com/redshrimp.art/" target="_blank" rel="noopener noreferrer">
+            Instagram.
+          </a>
 
-            <section class="about-projects">
-
-            </section>
-
+          <a href="https://x.com/paprikavencidaO" target="_blank" rel="noopener noreferrer">
+            Twitter.
+          </a>
         </div>
+      </section>
 
-    </main>
+      <section class="about-projects">
+        <h4>O que eu ando fazendo.</h4>
+
+        <p>
+          Entre uma ideia e outra, acabo me envolvendo em projetos
+          de música, programação, design e outras experiências criativas.
+          A maioria deles faz parte do meu pequeno ecossistema criativo,
+          Chroma Flower.
+        </p>
+
+        <a href="https://linktr.ee/chromaflower" target="_blank" rel="noopener noreferrer">
+          Conheça a Chroma Flower.
+        </a>
+      </section>
+
+    </div>
+  </main>
 
   <footer>
     <p>© <span id="year"></span> Chroma Flower</p>
   </footer>
 
   <script src="../main.js"></script>
-  
+
 </body>
 </html>

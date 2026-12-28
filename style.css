@@ -1,4 +1,8 @@
 
+/* =================================
+   01. VARIÁVEIS
+================================= */
+
 :root {
   color-scheme: light;
 
@@ -7,14 +11,16 @@
   --vermelho: #DD3A44;
   --laranja: #F2B078;
   --amarelo: #FFF197;
+
   --borda: #D5CEC7;
+  --borda-card: #B9AAA0;
 
   --texto-secundario: #777;
-  --borda-card: #B9AAA0;
 }
 
+
 /* =================================
-   01. RESET E ESTRUTURA GERAL
+   02. RESET E ESTRUTURA GERAL
 ================================= */
 
 * {
@@ -53,6 +59,7 @@ h1 {
 
   font-size: clamp(32px, 5vw, 48px);
   line-height: 1.2;
+
   overflow-wrap: anywhere;
 }
 
@@ -61,8 +68,9 @@ h1 {
   font-size: 18px;
 }
 
+
 /* =================================
-   02. CABEÇALHO
+   03. CABEÇALHO
 ================================= */
 
 .header {
@@ -89,6 +97,7 @@ h1 {
 .header-nav a {
   color: var(--preto);
   text-decoration: none;
+
   transition: color 0.2s ease;
 }
 
@@ -103,8 +112,9 @@ h1 {
   opacity: 0.6;
 }
 
+
 /* =================================
-   03. PÁGINA INICIAL
+   04. PÁGINA INICIAL
 ================================= */
 
 /* Imagem de perfil */
@@ -118,6 +128,7 @@ h1 {
 
   margin: 0 auto 28px;
 }
+
 
 /* Redes sociais */
 
@@ -140,7 +151,8 @@ h1 {
   color: var(--vermelho);
 }
 
-/* Grade de navegação */
+
+/* Navegação */
 
 .panel {
   display: grid;
@@ -178,44 +190,350 @@ h1 {
   color: var(--branco);
 }
 
+
+/* Seções de conteúdo */
+
+.latest-video,
+.latest-releases {
+  width: 100%;
+  margin-top: 40px;
+}
+
+
+/* Cabeçalho das seções */
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+
+  border-bottom: 1px solid var(--borda);
+}
+
+.section-header h2 {
+  margin: 0;
+
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.section-header > a {
+  color: var(--texto-secundario);
+  font-size: 12px;
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.section-header > a:hover {
+  color: var(--vermelho);
+}
+
+
+/* Card de vídeo */
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+
+  padding: 10px;
+
+  border: 1px solid var(--preto);
+
+  color: var(--preto);
+  text-decoration: none;
+
+  transition: background-color 0.2s ease;
+}
+
+.video-card img {
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 16 / 9;
+
+  object-fit: cover;
+}
+
+.video-info h3 {
+  margin: 0 0 4px;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.video-info p {
+  margin: 0;
+
+  color: var(--texto-secundario);
+  font-size: 12px;
+}
+
+.video-card:hover {
+  background-color: var(--vermelho);
+}
+
+.video-card:hover .video-info h3,
+.video-card:hover .video-info p {
+  color: var(--branco);
+}
+
+
+/* Cards de lançamentos */
+
+.latest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.latest-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+
+  min-width: 0;
+  padding: 10px;
+
+  border: 1px solid var(--preto);
+
+  color: var(--preto);
+  text-decoration: none;
+
+  transition: background-color 0.2s ease;
+}
+
+.latest-card img {
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  object-fit: cover;
+}
+
+.latest-info h3 {
+  margin: 0 0 4px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.latest-info p {
+  margin: 0;
+
+  color: var(--texto-secundario);
+  font-size: 12px;
+}
+
+.latest-card:hover {
+  background-color: var(--vermelho);
+}
+
+.latest-card:hover .latest-info h3,
+.latest-card:hover .latest-info p {
+  color: var(--branco);
+}
+
+
 /* Acessibilidade */
 
 .panel a:focus-visible,
-.social a:focus-visible {
+.social a:focus-visible,
+.section-header a:focus-visible,
+.video-card:focus-visible,
+.latest-card:focus-visible {
   outline: 2px solid var(--vermelho);
   outline-offset: 4px;
 }
 
+
 /* =================================
-   04. PÁGINA DE CONTATO
+   05. SOBRE
+================================= */
+
+.about-page {
+  text-align: left;
+}
+
+
+/* Introdução */
+
+.about-intro {
+  margin-bottom: 38px;
+}
+
+.about-label {
+  color: var(--vermelho);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-intro h2 {
+  margin: 12px 0 16px;
+
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.about-intro p,
+.about-projects p {
+  max-width: 650px;
+  margin: 0 0 12px;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* Interesses, música e projetos */
+
+.about-interests,
+.about-music,
+.about-projects {
+  margin-top: 34px;
+}
+
+.about-interests h4,
+.about-music h4,
+.about-projects h4 {
+  margin: 0 0 12px;
+  padding-bottom: 10px;
+
+  border-bottom: 1px solid var(--borda);
+
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.about-interests p,
+.about-music p {
+  margin: 0 0 14px;
+
+  color: var(--texto-secundario);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* Spotify */
+
+.about-music iframe {
+  display: block;
+
+  width: 100%;
+
+  border: 0;
+}
+
+
+/* Links dos projetos */
+
+.about-projects a {
+  display: inline-block;
+
+  margin-top: 5px;
+
+  color: var(--preto);
+  font-size: 14px;
+
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  transition: color 0.2s ease;
+}
+
+.about-projects a:hover {
+  color: var(--vermelho);
+}
+
+
+/* Redes sociais da página About */
+
+.about-social {
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
+
+  margin: 0;
+}
+
+
+/* =================================
+   06. PÁGINA DE CONTATO
 ================================= */
 
 .contact-page {
   text-align: left;
 }
 
-.contact-page section {
-  margin-bottom: 32px;
+.contact-intro {
+  max-width: 600px;
+  margin-bottom: 40px;
+
+  line-height: 1.5;
 }
 
-.contact-page h1,
-.contact-page h2,
-.contact-page p {
-  text-align: left;
+.contact-section {
+  margin-bottom: 34px;
 }
 
-.contact-page .social {
-  flex-direction: column;
+.contact-section h2 {
+  margin: 0 0 10px;
+
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.contact-section p {
+  margin: 0 0 12px;
+
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.contact-section > a {
+  color: var(--preto);
+  font-size: 15px;
+
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  overflow-wrap: anywhere;
+
+  transition: color 0.2s ease;
+}
+
+.contact-section > a:hover {
+  color: var(--vermelho);
+}
+
+.contact-section .social {
   align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
   gap: 10px;
+
+  margin: 0;
 }
 
-.contact-page > .social a {
-  width: fit-content;
+.contact-section .social a {
+  font-size: 15px;
 }
+
 
 /* =================================
-   05. DISCOGRAFIA
+   07. DISCOGRAFIA
 ================================= */
 
 /* Estrutura geral */
@@ -228,6 +546,7 @@ h1 {
   width: 100%;
   margin-top: 28px;
 }
+
 
 /* Seções de artistas */
 
@@ -251,6 +570,7 @@ h1 {
   font-weight: 600;
 }
 
+
 /* Grade de lançamentos */
 
 .release-grid {
@@ -262,6 +582,7 @@ h1 {
   width: 100%;
   min-width: 0;
 }
+
 
 /* Cards */
 
@@ -283,26 +604,24 @@ h1 {
   text-decoration: none;
 
   transition: background-color 0.2s ease;
-  
-  border: 1px solid var(--preto);
-  transition: background-color 0.2s ease;
 }
 
 .release-card:hover {
   background-color: var(--vermelho);
   border-color: var(--preto);
+  color: var(--branco);
 }
 
-.release-card:hover,
 .release-card:hover .release-info span,
-.release-card:hover .release-year {
+.release-card:hover .release-year,
+.release-card:hover .release-tag {
   color: var(--branco);
 }
 
 .release-card:hover .release-tag {
-  color: var(--branco);
   border-color: var(--branco);
 }
+
 
 /* Capas */
 
@@ -316,7 +635,8 @@ h1 {
   object-fit: cover;
 }
 
-/* Informações do lançamento */
+
+/* Informações */
 
 .release-info {
   display: flex;
@@ -332,7 +652,8 @@ h1 {
   overflow-wrap: anywhere;
 }
 
-/* Tags: Album, EP, Single etc. */
+
+/* Tags */
 
 .release-tag {
   display: inline-block;
@@ -345,9 +666,11 @@ h1 {
   color: #75665D;
   font-size: 10px;
   font-weight: 500;
+
   text-transform: uppercase;
   white-space: nowrap;
 }
+
 
 /* Ano */
 
@@ -356,14 +679,9 @@ h1 {
   font-size: 12px;
 }
 
-.contact-page .release-card {
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-}
 
 /* =================================
-   06. PORTFÓLIO
+   08. PORTFÓLIO
 ================================= */
 
 /* Introdução */
@@ -372,6 +690,7 @@ h1 {
   margin-bottom: 40px;
   text-align: center;
 }
+
 
 /* Links */
 
@@ -403,6 +722,7 @@ h1 {
   color: var(--branco);
 }
 
+
 /* Seções */
 
 .portfolio-section {
@@ -416,6 +736,7 @@ h1 {
 .portfolio-section > p {
   margin-bottom: 18px;
 }
+
 
 /* Grade de projetos */
 
@@ -459,6 +780,7 @@ h1 {
 .portfolio-item span {
   font-size: 0.9rem;
   font-weight: 600;
+
   overflow-wrap: anywhere;
 }
 
@@ -471,8 +793,9 @@ h1 {
   overflow-wrap: anywhere;
 }
 
+
 /* =================================
-   07. SETUP
+   09. SETUP
 ================================= */
 
 /* Introdução */
@@ -494,6 +817,7 @@ h1 {
   font-size: 0.75rem;
 }
 
+
 /* Seções */
 
 .setup-section {
@@ -509,7 +833,8 @@ h1 {
   font-size: 0.85rem;
 }
 
-/* Lista de equipamentos */
+
+/* Equipamentos */
 
 .setup-list {
   display: flex;
@@ -540,7 +865,8 @@ h1 {
   text-align: right;
 }
 
-/* Grade de programas */
+
+/* Programas */
 
 .software-grid {
   display: grid;
@@ -569,7 +895,8 @@ h1 {
   font-size: 0.75rem;
 }
 
-/* Observação final */
+
+/* Observação */
 
 .setup-note {
   padding-top: 18px;
@@ -580,8 +907,9 @@ h1 {
   font-size: 0.8rem;
 }
 
+
 /* =================================
-   08. HOME SERVER
+   10. HOME SERVER
 ================================= */
 
 /* Introdução */
@@ -604,6 +932,7 @@ h1 {
   font-size: 0.75rem;
 }
 
+
 /* Seções */
 
 .server-section {
@@ -620,6 +949,7 @@ h1 {
   font-size: 0.85rem;
   line-height: 1.5;
 }
+
 
 /* Visão geral */
 
@@ -650,8 +980,10 @@ h1 {
 .server-info strong {
   font-size: 0.9rem;
   font-weight: 600;
+
   overflow-wrap: anywhere;
 }
+
 
 /* Hardware e infraestrutura */
 
@@ -682,8 +1014,10 @@ h1 {
 .server-item strong {
   font-weight: 600;
   text-align: right;
+
   overflow-wrap: anywhere;
 }
+
 
 /* Serviços */
 
@@ -730,6 +1064,7 @@ h1 {
   line-height: 1.5;
 }
 
+
 /* Status */
 
 .server-status {
@@ -741,6 +1076,7 @@ h1 {
   font-size: 0.65rem;
   text-transform: lowercase;
 }
+
 
 /* Histórico */
 
@@ -771,6 +1107,7 @@ h1 {
   font-weight: 500;
 }
 
+
 /* Observação */
 
 .server-note {
@@ -783,8 +1120,9 @@ h1 {
   line-height: 1.5;
 }
 
+
 /* =================================
-   09. RODAPÉ
+   11. RODAPÉ
 ================================= */
 
 footer {
@@ -792,8 +1130,9 @@ footer {
   font-size: 13px;
 }
 
+
 /* =================================
-   10. RESPONSIVIDADE
+   12. RESPONSIVIDADE
 ================================= */
 
 /* Tablets */
@@ -806,11 +1145,12 @@ footer {
 
 }
 
+
 /* Celulares */
 
 @media (max-width: 600px) {
 
-  /* Estrutura */
+  /* Estrutura geral */
 
   body {
     padding: 16px 12px;
@@ -828,6 +1168,7 @@ footer {
     font-size: 16px;
   }
 
+
   /* Cabeçalho */
 
   .header {
@@ -838,6 +1179,7 @@ footer {
     gap: 8px;
     font-size: 12px;
   }
+
 
   /* Página inicial */
 
@@ -856,8 +1198,35 @@ footer {
   .panel a {
     min-height: 64px;
     padding: 12px 6px;
+
     font-size: 13px;
   }
+
+  .section-header h2 {
+    font-size: 19px;
+  }
+
+  .latest-grid {
+    gap: 10px;
+  }
+
+  .latest-card {
+    padding: 7px;
+  }
+
+
+  /* About */
+
+  .about-intro h2 {
+    font-size: 24px;
+  }
+
+  .about-interests h4,
+  .about-music h4,
+  .about-projects h4 {
+    font-size: 17px;
+  }
+
 
   /* Discografia */
 
@@ -873,11 +1242,13 @@ footer {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+
   /* Portfólio */
 
   .portfolio-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
 
   /* Setup */
 
@@ -895,7 +1266,8 @@ footer {
     text-align: left;
   }
 
-  /* Home Server */
+
+  /* Home server */
 
   .server-overview {
     grid-template-columns: 1fr;
@@ -917,17 +1289,8 @@ footer {
 
 }
 
-/* Celulares pequenos */
 
-@media (max-width: 450px) {
-
-  .release-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-}
-
-/* Telas muito pequenas */
+/* Celulares muito pequenos */
 
 @media (max-width: 360px) {
 
@@ -939,4 +1302,78 @@ footer {
     grid-template-columns: 1fr;
   }
 
+}
+
+
+/* Journal */
+
+.journal-page {
+  text-align: left;
+}
+
+.journal-intro {
+  margin-bottom: 42px;
+}
+
+.journal-label {
+  color: var(--vermelho);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.journal-intro h2 {
+  margin: 12px 0 16px;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.journal-intro p {
+  max-width: 600px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.journal-post {
+  padding: 22px 0;
+  border-top: 1px solid var(--borda);
+}
+
+.journal-meta {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 12px;
+  color: var(--texto-secundario);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.journal-meta span:last-child {
+  color: var(--vermelho);
+}
+
+.journal-post h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.journal-post p {
+  max-width: 650px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .journal-intro h2 {
+    font-size: 24px;
+  }
+
+  .journal-post h3 {
+    font-size: 16px;
+  }
 }

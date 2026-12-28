@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,13 +12,18 @@
 </head>
 
 <body>
+
   <main>
-    
+
+    <!-- Header -->
+
     <header class="header">
-      <nav class="header-nav">
+      <nav class="header-nav" aria-label="Navegação principal">
         <a href="index.html">home</a>
         <span>|</span>
         <a href="pages/about.html">about</a>
+        <span>|</span>
+        <a href="pages/journal.html">journal</a>
         <span>|</span>
         <a href="pages/contact.html">contact</a>
         <span>|</span>
@@ -25,29 +31,126 @@
       </nav>
     </header>
 
+
+    <!-- Main content -->
+
     <div class="page">
-      <img src="assets/icons/Sometimes - Icon.png" alt="Ícone de paprikavencida" class="img">
 
-      <h2>paprikavencida</h2>
-      <p>creating things, collecting ideas and making noise.</p>
+      <!-- Profile -->
 
-      <nav class="social" aria-label="Redes sociais">
-        <a href="https://www.youtube.com/@paprikavencida">YouTube.</a>
-        <a href="https://www.instagram.com/paprikavencida">Instagram.</a>
-        <a href="https://www.twitch.tv/paprikavencida">Twitch.</a>
-        <a href="https://open.spotify.com/intl-pt/artist/60CywZhdVC3bDvtV2MDta2">Spotify.</a>
-      </nav>
+      <section class="profile">
+        <img
+          src="assets/icons/Sometimes - Icon.png"
+          alt="Ícone de paprikavencida"
+          class="img"
+        >
 
-      <section class="panel" aria-label="Links e projetos">
+        <h1>paprikavencida</h1>
+
+        <p>às vezes eu faço música, vídeos e outras coisas.</p>
+
+        <nav class="social" aria-label="Redes sociais">
+          <a href="https://www.youtube.com/@paprikavencida">YouTube.</a>
+          <a href="https://www.instagram.com/paprikavencida">Instagram.</a>
+          <a href="https://www.twitch.tv/paprikavencida">Twitch.</a>
+          <a href="https://open.spotify.com/intl-pt/artist/60CywZhdVC3bDvtV2MDta2">Spotify.</a>
+        </nav>
+      </section>
+
+
+      <!-- Navigation panel -->
+
+      <nav class="panel" aria-label="Links e projetos">
         <a href="pages/discography.html">Discografia.</a>
         <a href="pages/portfolio.html">Portfólio.</a>
         <a href="https://github.com/paprikavencida?tab=repositories">Projetos.</a>
-
         <a href="pages/setup.html">Setup.</a>
         <a href="pages/homeserver.html">Home server.</a>
         <a href="https://sandwiche.me/warpedblossom">Warped Blossom.</a>
+      </nav>
+
+
+      <!-- Latest video -->
+
+      <section
+        class="latest-video"
+        id="latest-video"
+        data-video-url="https://youtu.be/CT3tdk0Pas8"
+      >
+
+        <div class="section-header">
+          <h2>Latest video.</h2>
+
+          <a
+            href="https://www.youtube.com/@paprikavencida"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View channel.
+          </a>
+        </div>
+
+        <a
+          class="video-card"
+          id="latest-video-card"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img id="latest-video-thumbnail" alt="">
+
+          <div class="video-info">
+            <h3 id="latest-video-title">Carregando vídeo...</h3>
+            <p id="latest-video-author">YouTube</p>
+          </div>
+        </a>
+
       </section>
+
+
+      <!-- Latest releases -->
+
+      <section class="latest-releases">
+
+        <div class="section-header">
+          <h2>Latest releases.</h2>
+
+          <a href="pages/discography.html">
+            View discography.
+          </a>
+        </div>
+
+        <div class="latest-grid">
+
+          <a href="LINK_DO_LANCAMENTO_1" class="latest-card">
+            <img
+              src="assets/img/albuns/mwsa.png"
+              alt="Capa de my work space ambient"
+            >
+
+            <div class="latest-info">
+              <h3>my work space ambient.</h3>
+              <p>blur garden · 2026</p>
+            </div>
+          </a>
+
+          <a href="LINK_DO_LANCAMENTO_2" class="latest-card">
+            <img
+              src="assets/img/albuns/brilhe.png"
+              alt="Capa de Brilhe como se fosse a última vez"
+            >
+
+            <div class="latest-info">
+              <h3>Brilhe como se fosse a última vez.</h3>
+              <p>metronoguide · 2026</p>
+            </div>
+          </a>
+
+        </div>
+
+      </section>
+
     </div>
+
   </main>
 
   <footer>
