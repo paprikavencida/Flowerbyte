@@ -2,7 +2,7 @@
 
 **A personal digital space for projects, creative work, ideas, and everything I build along the way.**
 
-Flowerbyte is my personal website and digital home — a place to collect my interests, share creative work, document ongoing projects, and keep track of things I'm working on.
+Flowerbyte is my personal website and digital home a place to collect my interests, share creative work, document ongoing projects, and keep track of things I'm working on.
 
 It brings together different parts of my digital presence, including music, design, programming, personal experiments, and other creative pursuits.
 
