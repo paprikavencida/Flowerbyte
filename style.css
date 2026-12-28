@@ -679,6 +679,28 @@ h1 {
   font-size: 12px;
 }
 
+/* Text */
+
+.discography-page {
+  text-align: left;
+}
+
+.discography-intro {
+  text-align: left;
+}
+
+.artist-section {
+  text-align: left;
+}
+
+.artist-section h2 {
+  text-align: left;
+}
+
+.release-info {
+  text-align: left;
+}
+
 
 /* =================================
    08. PORTFÓLIO
