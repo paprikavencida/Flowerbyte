@@ -283,10 +283,25 @@ h1 {
   text-decoration: none;
 
   transition: background-color 0.2s ease;
+  
+  border: 1px solid var(--preto);
+  transition: background-color 0.2s ease;
 }
 
 .release-card:hover {
-  background-color: #E5DCD3;
+  background-color: var(--vermelho);
+  border-color: var(--preto);
+}
+
+.release-card:hover,
+.release-card:hover .release-info span,
+.release-card:hover .release-year {
+  color: var(--branco);
+}
+
+.release-card:hover .release-tag {
+  color: var(--branco);
+  border-color: var(--branco);
 }
 
 /* Capas */
