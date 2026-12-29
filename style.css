@@ -70,7 +70,7 @@ h1 {
 
 
 /* =================================
-   03. CABEÇALHO
+   03. CABEÇALHO E NAVEGAÇÃO
 ================================= */
 
 .header {
@@ -152,7 +152,7 @@ h1 {
 }
 
 
-/* Navegação */
+/* Navegação principal */
 
 .panel {
   display: grid;
@@ -356,7 +356,7 @@ h1 {
 
 
 /* =================================
-   05. SOBRE
+   05. ABOUT
 ================================= */
 
 .about-page {
@@ -395,7 +395,23 @@ h1 {
 }
 
 
-/* Interesses, música e projetos */
+/* Links da introdução */
+
+.about-intro a {
+  color: var(--preto);
+
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  transition: color 0.2s ease;
+}
+
+.about-intro a:hover {
+  color: var(--vermelho);
+}
+
+
+/* Seções */
 
 .about-interests,
 .about-music,
@@ -429,7 +445,6 @@ h1 {
 
 .about-music iframe {
   display: block;
-
   width: 100%;
 
   border: 0;
@@ -457,7 +472,7 @@ h1 {
 }
 
 
-/* Redes sociais da página About */
+/* Redes sociais */
 
 .about-social {
   justify-content: flex-start;
@@ -470,7 +485,86 @@ h1 {
 
 
 /* =================================
-   06. PÁGINA DE CONTATO
+   06. JOURNAL
+================================= */
+
+.journal-page {
+  text-align: left;
+}
+
+
+/* Introdução */
+
+.journal-intro {
+  margin-bottom: 42px;
+}
+
+.journal-label {
+  color: var(--vermelho);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.journal-intro h2 {
+  margin: 12px 0 16px;
+
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.journal-intro p {
+  max-width: 600px;
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* Publicações */
+
+.journal-post {
+  padding: 22px 0;
+
+  border-top: 1px solid var(--borda);
+}
+
+.journal-meta {
+  display: flex;
+  gap: 14px;
+
+  margin-bottom: 12px;
+
+  color: var(--texto-secundario);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.journal-meta span:last-child {
+  color: var(--vermelho);
+}
+
+.journal-post h3 {
+  margin: 0 0 10px;
+
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.journal-post p {
+  max-width: 650px;
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* =================================
+   07. CONTACT
 ================================= */
 
 .contact-page {
@@ -483,6 +577,9 @@ h1 {
 
   line-height: 1.5;
 }
+
+
+/* Seções de contato */
 
 .contact-section {
   margin-bottom: 34px;
@@ -502,6 +599,9 @@ h1 {
   line-height: 1.5;
 }
 
+
+/* Links */
+
 .contact-section > a {
   color: var(--preto);
   font-size: 15px;
@@ -518,6 +618,9 @@ h1 {
   color: var(--vermelho);
 }
 
+
+/* Redes sociais */
+
 .contact-section .social {
   align-items: flex-start;
   justify-content: flex-start;
@@ -533,8 +636,17 @@ h1 {
 
 
 /* =================================
-   07. DISCOGRAFIA
+   08. DISCOGRAFIA
 ================================= */
+
+.discography-page {
+  text-align: left;
+}
+
+.discography-intro {
+  text-align: left;
+}
+
 
 /* Estrutura geral */
 
@@ -557,7 +669,9 @@ h1 {
 
   width: 100%;
   min-width: 0;
+
   margin-bottom: 0;
+  text-align: left;
 }
 
 .artist-section h2 {
@@ -568,6 +682,7 @@ h1 {
 
   font-size: 23px;
   font-weight: 600;
+  text-align: left;
 }
 
 
@@ -601,6 +716,7 @@ h1 {
   background-color: transparent;
   color: var(--preto);
 
+  text-align: left;
   text-decoration: none;
 
   transition: background-color 0.2s ease;
@@ -645,6 +761,7 @@ h1 {
   gap: 7px;
 
   min-width: 0;
+  text-align: left;
 }
 
 .release-info span {
@@ -679,31 +796,9 @@ h1 {
   font-size: 12px;
 }
 
-/* Text */
-
-.discography-page {
-  text-align: left;
-}
-
-.discography-intro {
-  text-align: left;
-}
-
-.artist-section {
-  text-align: left;
-}
-
-.artist-section h2 {
-  text-align: left;
-}
-
-.release-info {
-  text-align: left;
-}
-
 
 /* =================================
-   08. PORTFÓLIO
+   09. PORTFÓLIO
 ================================= */
 
 /* Introdução */
@@ -817,7 +912,7 @@ h1 {
 
 
 /* =================================
-   09. SETUP
+   10. SETUP
 ================================= */
 
 /* Introdução */
@@ -929,9 +1024,19 @@ h1 {
   font-size: 0.8rem;
 }
 
+/* Alinhamento da página Setup */
+.setup-intro h1,
+.setup-intro h2,
+.setup-intro p,
+.setup-section h2,
+.setup-section p,
+.setup-note p {
+  text-align: left;
+}
+
 
 /* =================================
-   10. HOME SERVER
+   11. HOME SERVER
 ================================= */
 
 /* Introdução */
@@ -1142,9 +1247,65 @@ h1 {
   line-height: 1.5;
 }
 
+/* Alinhamento da página Home Server */
+
+.server-intro,
+.server-section,
+.server-overview,
+.server-info,
+.server-changelog,
+.server-note {
+  text-align: left;
+}
+
 
 /* =================================
-   11. RODAPÉ
+   12. PÁGINA EM CONSTRUÇÃO
+================================= */
+
+.construction-page {
+  padding-top: 80px;
+  padding-bottom: 80px;
+
+  text-align: left;
+}
+
+.construction-label {
+  color: var(--vermelho);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.construction-page h1 {
+  margin: 14px 0;
+
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.construction-page p {
+  max-width: 500px;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.construction-status {
+  display: inline-block;
+
+  margin-top: 18px;
+
+  color: var(--texto-secundario);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+
+/* =================================
+   13. RODAPÉ
 ================================= */
 
 footer {
@@ -1154,7 +1315,7 @@ footer {
 
 
 /* =================================
-   12. RESPONSIVIDADE
+   14. RESPONSIVIDADE
 ================================= */
 
 /* Tablets */
@@ -1250,6 +1411,17 @@ footer {
   }
 
 
+  /* Journal */
+
+  .journal-intro h2 {
+    font-size: 24px;
+  }
+
+  .journal-post h3 {
+    font-size: 16px;
+  }
+
+
   /* Discografia */
 
   .discography {
@@ -1289,7 +1461,7 @@ footer {
   }
 
 
-  /* Home server */
+  /* Home Server */
 
   .server-overview {
     grid-template-columns: 1fr;
@@ -1324,78 +1496,4 @@ footer {
     grid-template-columns: 1fr;
   }
 
-}
-
-
-/* Journal */
-
-.journal-page {
-  text-align: left;
-}
-
-.journal-intro {
-  margin-bottom: 42px;
-}
-
-.journal-label {
-  color: var(--vermelho);
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-.journal-intro h2 {
-  margin: 12px 0 16px;
-  font-size: 27px;
-  font-weight: 600;
-}
-
-.journal-intro p {
-  max-width: 600px;
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.journal-post {
-  padding: 22px 0;
-  border-top: 1px solid var(--borda);
-}
-
-.journal-meta {
-  display: flex;
-  gap: 14px;
-  margin-bottom: 12px;
-  color: var(--texto-secundario);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.journal-meta span:last-child {
-  color: var(--vermelho);
-}
-
-.journal-post h3 {
-  margin: 0 0 10px;
-  font-size: 18px;
-  font-weight: 600;
-}
-
-.journal-post p {
-  max-width: 650px;
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-@media (max-width: 600px) {
-  .journal-intro h2 {
-    font-size: 24px;
-  }
-
-  .journal-post h3 {
-    font-size: 16px;
-  }
 }
